@@ -1,0 +1,4 @@
+pymupdf
+requests
+streamlit
+psutil

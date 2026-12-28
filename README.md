@@ -38,3 +38,4 @@ The app uses the "after" setup. If it scores worse, change `"hybrid"` to `"vecto
 Scanned PDFs are not supported. Tables may be read in the wrong order. Memory is Ollama's loaded models plus the Python process.
 "# campus-assistant" 
 "# campus-assistant-local" 
+"# campus-assistant-local" 
